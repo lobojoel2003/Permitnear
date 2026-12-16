@@ -1,0 +1,51 @@
+{
+	"name": "permitnear-web",
+	"version": "0.1.0",
+	"description": "Permitnear website: alerts for air permits proposed near you.",
+	"private": true,
+	"license": "AGPL-3.0-or-later",
+	"type": "module",
+	"engines": {
+		"node": ">=20.19"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"start": "node build",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --fail-on-warnings",
+		"lint": "prettier --check . && eslint .",
+		"format": "prettier --write .",
+		"test": "vitest run",
+		"test:e2e": "playwright test"
+	},
+	"dependencies": {
+		"maplibre-gl": "^6.22.0",
+		"postgres": "^4.3.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@playwright/test": "^1.63.0",
+		"@sveltejs/adapter-node": "^6.0.7",
+		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@types/node": "^26.6.12",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.2.0",
+		"eslint-plugin-svelte": "^3.24.1",
+		"globals": "^17.15.0",
+		"prettier": "^3.10.3",
+		"prettier-plugin-svelte": "^4.2.0",
+		"svelte": "^5.61.1",
+		"svelte-check": "^4.8.1",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.76.0",
+		"vite": "^8.4.4",
+		"vitest": "^5.1.2"
+	}
+}

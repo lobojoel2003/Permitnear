@@ -1,0 +1,29 @@
+name: Add a state
+description: Ask for (or offer to build) a scraper for another state's air permit notices.
+labels: [new-state]
+body:
+  - type: input
+    id: state
+    attributes:
+      label: State and agency
+      placeholder: e.g. Texas, TCEQ
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Where the agency posts draft air permit notices
+      placeholder: https://...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Does the page list addresses? Comment deadlines? Is there an RSS feed or data download?
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I would like to write the scraper (see docs/adding-a-state.md)

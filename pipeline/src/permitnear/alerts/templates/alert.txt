@@ -1,0 +1,22 @@
+{{ intro }}
+
+{% for entry in items %}
+{{ entry.item.headline }}
+{{ entry.where[0]|upper }}{{ entry.where[1:] }}.
+{% if entry.item.pollutants %}
+{{ copy.pollutants }}: {{ entry.item.pollutants|join(", ") }}
+{% endif %}
+{% if entry.deadline and kind != "decision" %}
+{{ copy.deadline }}: {{ entry.deadline }}
+{% endif %}
+{% if entry.hearing and kind in ("hearing", "new") %}
+{{ copy.hearing }}: {{ entry.hearing }}{% if entry.item.hearing_details %} ({{ entry.item.hearing_details }}){% endif %}
+
+{% endif %}
+{{ copy.read_decision if kind == "decision" else copy.read_more }}:
+{{ entry.url }}
+
+{% endfor %}
+--
+{{ copy.footer.format(label=label) }}
+{{ copy.manage }}: {{ manage_url }}

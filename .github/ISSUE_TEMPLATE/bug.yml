@@ -1,0 +1,20 @@
+name: Bug report
+description: Something on the site, in an alert or in the pipeline is wrong.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the page address or the notice, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it?
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Shown in the site footer, at /api/health, or by `permitnear version`.

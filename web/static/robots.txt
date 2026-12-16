@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /manage/
+Disallow: /es/manage/
+Disallow: /confirm/
+Disallow: /es/confirm/
+Disallow: /verify/
+Disallow: /es/verify/

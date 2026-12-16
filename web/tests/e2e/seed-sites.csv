@@ -1,0 +1,130 @@
+id,name,kind,address,city,state,latitude,longitude
+180001301774,Timothy L Johnson Academy,school,4625 Werling Dr,Fort Wayne,IN,41.039295,-85.105113
+180002100319,Signature School Inc,school,610 Main St,Evansville,IN,37.973200,-87.569000
+180004802163,East Chicago Urban Enterprise Academy,school,1402 E Chicago Ave,East Chicago,IN,41.629629,-87.453264
+180005402235,East Chicago Lighthouse,school,3916 Pulaski,East Chicago,IN,41.642000,-87.444125
+180008802495,Discovery Charter School,school,800 Canonie Dr,Porter,IN,41.638615,-87.052374
+180013102539,Smith Academy for Excellence,school,725 W Washington Blvd,Fort Wayne,IN,41.075500,-85.148700
+180020302668,Timothy L. Johnson Academy Middle,school,4625 Werling Drive,Fort Wayne,IN,41.039295,-85.105113
+180090000166,Bremen Elementary/Middle School,school,700 W South St,Bremen,IN,41.444700,-86.153900
+180090000168,Bremen Senior High School,school,511 W Grant St,Bremen,IN,41.443700,-86.152700
+180280000337,Newton Yost Elementary School,school,100 W Beam St,Porter,IN,41.617700,-87.078200
+180285002519,Prince Chapman Academy,school,4808 E paulding Rd,Fort Wayne,IN,41.030519,-85.075412
+180288000362,Abraham Lincoln Elementary School,school,3551 Block Avenue,East Chicago,IN,41.649826,-87.441304
+180288000364,Benjamin Harrison Elementary Sch,school,4411 Magoun,East Chicago,IN,41.633600,-87.481800
+180288000365,Carrie Gosch PK Center,school,4001 Indianapolis Blvd,East Chicago,IN,41.640508,-87.479903
+180288000368,George Washington Elementary Sch,school,2400 Cardinal Drive,East Chicago,IN,41.635674,-87.442026
+180288000370,Joseph Block Middle School,school,2700 Cardinal Dr,East Chicago,IN,41.634600,-87.439500
+180288000375,William McKinley Elementary School,school,4825 Magoun Ave,East Chicago,IN,41.626000,-87.481900
+180288002272,East Chicago Central High School,school,1100 W Columbus Drive,East Chicago,IN,41.640240,-87.485211
+180327000428,Elkhart Area Career Center,school,2424 California Rd,Elkhart,IN,41.696400,-86.010100
+180327000436,Mary Daly Elementary School,school,1735 Strong Ave,Elkhart,IN,41.684800,-86.002000
+180327000438,North Side Middle School,school,300 Lawrence St,Elkhart,IN,41.701500,-85.974000
+180327000445,West Side Middle School,school,101 S Nappanee St,Elkhart,IN,41.685600,-86.005400
+180327000447,Woodland Elementary School,school,1220 CR 3,Elkhart,IN,41.699800,-86.017000
+180327002693,Elkhart High School,school,2608 California Rd,Elkhart,IN,41.696500,-86.014211
+180345000458,Cedar Hall Community School,school,2100 N Fulton Ave,Evansville,IN,37.998400,-87.581500
+180345000466,Francis Joseph Reitz High School,school,350 Dreier Blvd,Evansville,IN,37.973100,-87.605600
+180345000471,Helfrich Park STEM Academy,school,2603 W Maryland St,Evansville,IN,37.987000,-87.604300
+180345000473,Evans School,school,2727 N Evans Ave,Evansville,IN,38.005500,-87.549600
+180345000484,Stringtown Elementary School,school,4720 Stringtown Rd,Evansville,IN,38.021800,-87.563200
+180345000485,Tekoppel Elementary School,school,111 N Tekoppel Ave,Evansville,IN,37.979600,-87.618300
+180345000487,Vogel Elementary School,school,1500 Oak Hill Rd,Evansville,IN,37.991100,-87.527800
+180345002462,Academy for Innovative Studies,school,2319 Stringtown Rd,Evansville,IN,37.998665,-87.553165
+180345002464,New Tech Institute,school,1901 Lynch Rd,Evansville,IN,38.011200,-87.530200
+180345002753,EVSC Virtual Academy,school,2319 Stringtown Road,Evansville,IN,37.998665,-87.553165
+180363000511,Adams Elementary School,school,3000 New Haven Ave,Fort Wayne,IN,41.068400,-85.099400
+180363000517,Bloomingdale Elementary School,school,1300 Orchard St,Fort Wayne,IN,41.086300,-85.147600
+180363000519,Bunche Elementary School,school,1111 Greene St,Fort Wayne,IN,41.066700,-85.122400
+180363000522,Forest Park Elementary School,school,2004 Alabama Ave,Fort Wayne,IN,41.094100,-85.120600
+180363000528,Anthis Career Center,school,1200 S Barr St,Fort Wayne,IN,41.074692,-85.135708
+180363000535,John S Irwin Elementary School,school,3501 S Anthony Blvd,Fort Wayne,IN,41.053300,-85.112900
+180363000538,Lakeside Middle School,school,2100 Lake Ave,Fort Wayne,IN,41.089100,-85.111000
+180363000546,Memorial Park Middle School,school,2200 Maumee Ave,Fort Wayne,IN,41.074900,-85.108900
+180363000550,North Side High School,school,475 E State St,Fort Wayne,IN,41.097300,-85.135500
+180363000562,South Side High School,school,3601 S Calhoun St,Fort Wayne,IN,41.052600,-85.137100
+180363000563,South Wayne Elementary School,school,810 Cottage Ave,Fort Wayne,IN,41.058000,-85.148400
+180363000567,Washington Elementary School,school,1015 W Wash Blvd,Fort Wayne,IN,41.074800,-85.152300
+180363000570,Weisser Park Elementary School,school,902 Colerick St,Fort Wayne,IN,41.056900,-85.123900
+180363000948,Study Elementary School,school,2414 Brooklyn Ave,Fort Wayne,IN,41.062400,-85.166400
+180363001541,Whitney M Young Early Childhood,school,1026 E Pontiac St,Fort Wayne,IN,41.059497,-85.123641
+180363002197,Fairfield Elementary School,school,2825 Fairfield Ave,Fort Wayne,IN,41.059000,-85.144100
+180363002712,Fort Wayne Virtual Academy,school,1200 S Clinton St,Fort Wayne,IN,41.074384,-85.137818
+180363002781,Amp Lab at Electric Works,school,1030 Swinney Ave,Fort Wayne,IN,41.070105,-85.151425
+180459000214,Joan Martin Elementary School,school,301 E 10th St,Hobart,IN,41.520900,-87.257000
+180459000774,Hobart High School,school,2211 E Tenth St,Hobart,IN,41.519700,-87.232000
+180471002093,Flint Springs Elementary,school,1360 E Tipton St,Huntington,IN,40.899079,-85.474654
+180471002598,Huntington Schools Preschool,school,1360 E Tipton Street,Huntington,IN,40.899079,-85.474654
+180558001010,Hailmann Elementary School,school,1001 E Ohio St,LaPorte,IN,41.610600,-86.701600
+180558001011,Handley Elementary School,school,408 10th St,LaPorte,IN,41.597392,-86.723726
+180558001012,Kesling Intermediate School,school,306 E 18th St,LaPorte,IN,41.589575,-86.716941
+180558002680,LaPorte Middle School,school,306 E 18th Street,LaPorte,IN,41.589575,-86.716941
+180660000199,Orchard View School,school,56734 Northridge Dr,Middlebury,IN,41.672361,-85.724134
+180660001162,Northridge Middle School,school,56691 Northridge Dr,Middlebury,IN,41.672866,-85.726857
+180660001164,Middlebury Elementary School,school,432 S Main St,Middlebury,IN,41.669100,-85.704500
+180660001165,Northridge High School,school,56779 Northridge Dr,Middlebury,IN,41.670045,-85.735268
+180660002427,Heritage Intermediate School,school,56647 Northridge Dr,Middlebury,IN,41.673274,-85.728842
+180795001364,North Elementary School,school,63 W Fletchall Ave,Poseyville,IN,38.171500,-87.785400
+180963001574,Columbia Elementary School,school,1502 Elm St,Rochester,IN,41.057500,-86.211800
+180963001575,George M Riddle Elementary School,school,302 Barkman St,Rochester,IN,41.071100,-86.223600
+180963001576,Rochester Community High School,school,1 Zebra Ln,Rochester,IN,41.057800,-86.224200
+180963001577,Rochester Community Middle School,school,650 Zebra Ln,Rochester,IN,41.055900,-86.223800
+181026001640,South Adams Elementary School,school,1012 Starfire Way,Berne,IN,40.646914,-84.958402
+181026001641,South Adams Middle School,school,1212 Starfire Way,Berne,IN,40.646650,-84.959980
+181026001642,South Adams High School,school,1000 Parkway St,Berne,IN,40.646900,-84.960400
+181224000028,Wakarusa Elementary School,school,400 N Washington St,Wakarusa,IN,41.540700,-86.027600
+181224001958,North Wood Middle School,school,301 N Elkhart,Wakarusa,IN,41.540000,-86.021800
+220002301921,Southern University Lab School,school,129 Swan Street,Baton Rouge,LA,30.524543,-91.187280
+220002302402,Southern University Laboratory Virtual School,school,129 Swan Street,Baton Rouge,LA,30.524543,-91.187280
+220004701780,Riverside Alternative High School,school,3225 River Road,Bridge City,LA,29.938308,-90.167853
+220014802267,Madison Preparatory Academy,school,1555 Madison Avenue,Baton Rouge,LA,30.468500,-91.172890
+220015902331,Lycee Francais International de la Louisiane,school,1601 Leonidas Street,New Orleans,LA,29.953764,-90.130262
+220019602383,Dalton Elementary School A Redesign School,school,3605 Ontario Blvd,Baton Rouge,LA,30.476179,-91.153948
+220024102370,JCFA-East,school,3410 Jefferson Hwy,Jefferson,LA,29.962700,-90.160271
+220027000126,Greenacres Middle School,school,2220 Airline Drive,Bossier City,LA,32.542200,-93.707300
+220027000128,R. V. Kerr Elementary School,school,1700 Airline Drive,Bossier City,LA,32.518250,-93.694571
+220027000129,Meadowview Elementary School,school,4312 Shed Road,Bossier City,LA,32.543575,-93.681414
+220027000133,Plantation Park Elementary School,school,2410 Plantation Drive,Bossier City,LA,32.540624,-93.715608
+220027000137,Rusheon Middle School,school,2401 Old Minden Road,Bossier City,LA,32.520652,-93.704754
+220027000139,Waller Elementary School,school,1130 Patricia Drive,Bossier City,LA,32.509032,-93.697554
+220027001573,Cope Middle School,school,4814 Shed Road,Bossier City,LA,32.545360,-93.666590
+220027802436,Noble Minds,school,1333 S. Carrollton Avenue,New Orleans,LA,29.948143,-90.128284
+220027900903,Alice M Harte Elementary Charter School,school,5300 Berkley Dr.,New Orleans,LA,29.918802,-89.998935
+220028501620,Audubon Charter School,school,428 Broadway Avenue,New Orleans,LA,29.934141,-90.129965
+220032302496,Esperanza Charter School,school,9330 Forshey Street,New Orleans,LA,29.970590,-90.124490
+220033000214,S. P. Arnett Middle School,school,400 Sulphur Ave,Westlake,LA,30.243141,-93.252378
+220033000250,John J. Johnson II Elementary School,school,500 Malcolm Street,Lake Charles,LA,30.232938,-93.183273
+220033000277,Western Heights Elementary School,school,1100 Elizabeth Street,Westlake,LA,30.254340,-93.268020
+220033000278,Westlake High School,school,1000 Garden Drive,Westlake,LA,30.261361,-93.264174
+220033000279,Westwood Elementary School,school,1900 Sampson Street,Westlake,LA,30.256060,-93.257220
+220054000350,Belfair Montessori School,school,3450 Mission Drive,Baton Rouge,LA,30.480430,-91.143720
+220054000407,Park Elementary School,school,2680 Bogan Walk,Baton Rouge,LA,30.460585,-91.161596
+220054000446,Winbourne Elementary School,school,4503 Winbourne Ave,Baton Rouge,LA,30.480430,-91.143720
+220054000673,Community School For Apprenticeship Learning,school,1555 Madison Ave,Baton Rouge,LA,30.467574,-91.173643
+220054002440,Istrouma High School,school,3730 Winbourne,Baton Rouge,LA,30.477087,-91.152190
+220054002491,CSAL Elementary,school,1705 Madison Avenue,Baton Rouge,LA,30.470087,-91.172572
+220075000550,White Castle High School,school,32695 Graham Street,White Castle,LA,30.166173,-91.146095
+220075001980,Dorseyville Elementary School,school,31505 Hwy. 1 South,White Castle,LA,30.176140,-91.160110
+220084000622,Jefferson School,school,3900 Jefferson Highway,Jefferson,LA,29.961795,-90.166664
+220084000642,Riverdale High School,school,240 Riverdale Drive,Jefferson,LA,29.959244,-90.166318
+220084002486,Dr. John Ochsner Discovery Health Sciences Academy,school,1108 Shrewsbury,Jefferson,LA,29.966870,-90.161395
+220087000666,Carencro Middle School,school,4301 North University,Carencro,LA,30.316410,-92.050110
+220087000667,Carencro Bob Lilly Elementary,school,601 Tee Ma Road,Carencro,LA,30.318188,-92.040642
+220090000697,Bayou Blue Elementary School,school,1916 Bayou Blue Road,Houma,LA,29.645524,-90.686036
+220090001968,Bayou Blue Middle School,school,196 Mazerac Street,Houma,LA,29.641453,-90.679251
+220090002474,Bayou Blue Upper Elementary School,school,115 Mazerac Street,Houma,LA,29.641941,-90.682391
+220117002438,Elan Academy Charter School,school,6501 Berkley Dr.,New Orleans,LA,29.917077,-89.985209
+220117010435,The Leah Chase School,school,2727 S Carrollton Ave,New Orleans,LA,29.958165,-90.117297
+220129001943,Northwood High School,school,8830 Highway 1 North,Lena,LA,31.403925,-92.705265
+220141000816,C.F. Rowley Alternative School,school,49 Madison Avenue,Chalmette,LA,29.944497,-89.978257
+220141001125,Chalmette High School,school,1100 East Judge Perez Dr.,Chalmette,LA,29.937759,-89.953694
+220141002296,Andrew Jackson Middle School,school,201 8th Street,Chalmette,LA,29.950927,-89.983796
+220141002306,Chalmette Elementary School,school,75 East Chalmette Circle,Chalmette,LA,29.948280,-89.976894
+220141002338,Lacoste Elementary School,school,1625 Missouri Street,Chalmette,LA,29.943060,-89.944910
+220141002449,Arlene Meraux Elementary School,school,4004 Paris Rd,Chalmette,LA,29.958445,-89.957741
+220144000243,Ethel Schoeffner Elementary School,school,140 Plantation Road,Destrehan,LA,29.975416,-90.378277
+220144001148,Norco Elementary School,school,102 Fifth Street,Norco,LA,30.009305,-90.420663
+220174001370,Upper Little Caillou Elementary School,school,4824 Hwy. 56,Chauvin,LA,29.602342,-90.702759
+228010001614,Riverside Alternative High School,school,3225 River Road,Bridge City,LA,29.938320,-90.167840
+228010810432,Prescott K-8 Academy,school,4055 Prescott Rd,Baton Rouge,LA,30.488480,-91.148801
+228011610452,Elan Academy Charter School,school,6501 Berkley Dr.,New Orleans,LA,29.917077,-89.985209

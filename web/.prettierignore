@@ -1,0 +1,10 @@
+package-lock.json
+/static/
+/build/
+/.svelte-kit/
+node_modules
+test-results
+playwright-report
+tests/e2e/seed-notices.json
+tests/e2e/seed-sites.csv
+tests/e2e/seed-population.csv

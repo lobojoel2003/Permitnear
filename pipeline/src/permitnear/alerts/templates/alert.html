@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ subject }}</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f1ea;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1d2a26;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f1ea;">
+<tr><td align="center" style="padding:24px 12px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;background:#ffffff;border-radius:12px;overflow:hidden;">
+<tr><td style="background:#0f4c45;padding:18px 24px;color:#ffffff;font-size:18px;font-weight:700;letter-spacing:.2px;">Permitnear</td></tr>
+<tr><td style="padding:24px;">
+<p style="margin:0 0 20px;font-size:17px;line-height:1.5;">{{ intro }}</p>
+{% for entry in items %}
+<div style="border:1px solid #e3ded3;border-radius:10px;padding:16px 18px;margin:0 0 16px;">
+<p style="margin:0 0 6px;font-size:19px;font-weight:700;line-height:1.3;">{{ entry.item.headline }}</p>
+<p style="margin:0 0 12px;color:#55645f;font-size:15px;">{{ entry.where[0]|upper }}{{ entry.where[1:] }}</p>
+{% if entry.item.pollutants %}
+<p style="margin:0 0 8px;font-size:15px;"><strong>{{ copy.pollutants }}:</strong> {{ entry.item.pollutants|join(", ") }}</p>
+{% endif %}
+{% if entry.deadline and kind != "decision" %}
+<p style="margin:0 0 8px;font-size:15px;"><strong>{{ copy.deadline }}:</strong> <span style="background:#fff1cc;padding:1px 6px;border-radius:4px;">{{ entry.deadline }}</span></p>
+{% endif %}
+{% if entry.hearing and kind in ("hearing", "new") %}
+<p style="margin:0 0 8px;font-size:15px;"><strong>{{ copy.hearing }}:</strong> {{ entry.hearing }}{% if entry.item.hearing_details %} — {{ entry.item.hearing_details }}{% endif %}</p>
+{% endif %}
+<p style="margin:14px 0 0;"><a href="{{ entry.url }}" style="display:inline-block;background:#0f4c45;color:#ffffff;text-decoration:none;padding:10px 16px;border-radius:8px;font-weight:600;font-size:15px;">{{ copy.read_decision if kind == "decision" else copy.read_more }}</a></p>
+</div>
+{% endfor %}
+</td></tr>
+<tr><td style="padding:16px 24px 24px;color:#55645f;font-size:13px;line-height:1.5;border-top:1px solid #eee;">
+{{ copy.footer.format(label=label) }}<br>
+<a href="{{ manage_url }}" style="color:#0f4c45;">{{ copy.manage }}</a>
+</td></tr>
+</table>
+</td></tr>
+</table>
+</body>
+</html>

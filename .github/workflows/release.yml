@@ -1,0 +1,165 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*.*.*"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Tag matches VERSION
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/version.py check --tag "${GITHUB_REF_NAME}"
+      - id: version
+        run: echo "version=$(cat VERSION)" >> "$GITHUB_OUTPUT"
+
+  test:
+    name: Full test suite
+    needs: verify
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+      packages: write
+
+  artifacts:
+    name: Build artifacts
+    needs: [verify, test]
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.verify.outputs.version }}
+      BUILD: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: astral-sh/setup-uv@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Python wheel and source distribution
+        run: uv build pipeline --out-dir dist
+      - name: Website bundle
+        working-directory: web
+        run: |
+          npm ci
+          npm run build
+          tar -czf "../dist/permitnear-web-${VERSION}.tar.gz" build package.json package-lock.json
+      - name: Source archive and checksums
+        run: |
+          git archive --format=tar.gz --prefix="permitnear-${VERSION}/" -o "dist/permitnear-${VERSION}-source.tar.gz" HEAD
+          cd dist && sha256sum * > SHA256SUMS.txt && cat SHA256SUMS.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: release-dist
+          path: dist/
+          retention-days: 30
+
+  images:
+    name: Publish ${{ matrix.app }} image
+    needs: [verify, test]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+    strategy:
+      matrix:
+        app: [pipeline, web]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: docker/setup-qemu-action@v4
+      - uses: docker/setup-buildx-action@v4
+      - uses: docker/login-action@v4
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - id: meta
+        uses: docker/metadata-action@v6
+        with:
+          images: ghcr.io/${{ github.repository_owner }}/permitnear-${{ matrix.app }}
+          tags: |
+            type=semver,pattern={{version}}
+            type=semver,pattern={{major}}.{{minor}}
+            type=raw,value=${{ needs.verify.outputs.version }}-build.${{ github.run_number }}
+            type=raw,value=latest
+      - uses: docker/build-push-action@v7
+        with:
+          context: ${{ matrix.app }}
+          platforms: linux/amd64,linux/arm64
+          push: true
+          provenance: mode=max
+          sbom: true
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          build-args: |
+            VERSION=${{ needs.verify.outputs.version }}
+            BUILD=${{ github.run_number }}
+            REVISION=${{ github.sha }}
+          cache-from: type=gha,scope=${{ matrix.app }}
+          cache-to: type=gha,mode=max,scope=${{ matrix.app }}
+
+  publish:
+    name: GitHub Release
+    needs: [verify, artifacts, images]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: ${{ needs.verify.outputs.version }}
+      BUILD: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: release-dist
+          path: dist
+      - name: Write release notes
+        run: |
+          owner="${GITHUB_REPOSITORY_OWNER,,}"
+          {
+            python3 scripts/version.py notes "$VERSION"
+            echo
+            echo "## Install"
+            echo
+            echo "**Build** \`${VERSION}+build.${BUILD}\` from commit \`${GITHUB_SHA::7}\`."
+            echo
+            echo '```bash'
+            echo "docker pull ghcr.io/${owner}/permitnear-web:${VERSION}"
+            echo "docker pull ghcr.io/${owner}/permitnear-pipeline:${VERSION}"
+            echo '```'
+            echo
+            echo "Or run the whole stack with \`PERMITNEAR_TAG=${VERSION} docker compose up\` (see the README)."
+            echo
+            echo "| Asset | What it is |"
+            echo "| --- | --- |"
+            echo "| \`permitnear-${VERSION}-py3-none-any.whl\` | Python package: scrapers, ingest, alerts CLI (Apache-2.0) |"
+            echo "| \`permitnear-${VERSION}.tar.gz\` | Python source distribution |"
+            echo "| \`permitnear-web-${VERSION}.tar.gz\` | Built website for \`node build\` (AGPL-3.0) |"
+            echo "| \`permitnear-${VERSION}-source.tar.gz\` | Full source of this release |"
+            echo "| \`SHA256SUMS.txt\` | Checksums |"
+          } > notes.md
+          cat notes.md
+      - name: Create or update the release
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release edit "$GITHUB_REF_NAME" --notes-file notes.md
+            gh release upload "$GITHUB_REF_NAME" dist/* --clobber
+          else
+            prerelease=""
+            case "$VERSION" in *-*) prerelease="--prerelease" ;; esac
+            gh release create "$GITHUB_REF_NAME" dist/* --title "Permitnear ${VERSION}" \
+              --notes-file notes.md --verify-tag $prerelease
+          fi
