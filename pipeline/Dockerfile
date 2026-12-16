@@ -1,14 +1,14 @@
 # syntax=docker/dockerfile:1.7
 # Permitnear pipeline: scrapers, ingest, alerts worker (Apache-2.0)
 
-FROM python:3.13-slim AS build
+FROM python:3.15-slim AS build
 WORKDIR /src
 RUN pip install --no-cache-dir build==1.2.2.post1
 COPY pyproject.toml README.md LICENSE ./
 COPY src ./src
 RUN python -m build --wheel --outdir /dist
 
-FROM python:3.13-slim
+FROM python:3.15-slim
 ARG VERSION=0.0.0
 ARG BUILD=dev
 ARG REVISION=unknown
