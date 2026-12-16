@@ -16,8 +16,8 @@ concurrency:
 
 env:
   FORCE_COLOR: "1"
-  PYTHON_VERSION: "3.13"
-  NODE_VERSION: "22"
+  PYTHON_VERSION: "3.15"
+  NODE_VERSION: "26"
 
 jobs:
   versions:
@@ -33,7 +33,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python: ["3.12", "3.13"]
+        python: ["3.12", "3.13", "3.14", "3.15"]
     services:
       postgres:
         image: postgis/postgis:16-3.4

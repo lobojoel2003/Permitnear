@@ -1,14 +1,14 @@
 # syntax=docker/dockerfile:1.7
 # Permitnear website (AGPL-3.0)
 
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci --ignore-scripts
 COPY . .
 RUN npx svelte-kit sync && npm run build && npm prune --omit=dev --ignore-scripts
 
-FROM node:22-alpine
+FROM node:26-alpine
 ARG VERSION=0.0.0
 ARG BUILD=dev
 ARG REVISION=unknown
